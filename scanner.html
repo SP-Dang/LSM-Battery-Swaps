@@ -17,9 +17,20 @@
     #status { margin-top: 15px; font-weight: bold; }
   </style>
 </head>
+
 <body>
   <div class="card">
-    <h2>🔋 LSM Battery Station</h2>
+    <div style="margin-bottom: 15px;">
+      <span style="font-size: 36px; font-weight: 900; color: #2c3e50;">L</span>
+      <span style="font-size: 36px; font-weight: 900; color: #FF4500; margin-left: -5px;">S</span>
+      <span style="font-size: 36px; font-weight: 900; color: #2c3e50; margin-left: -5px;">M</span>
+      <div style="font-size: 10px; color: #7f8c8d; letter-spacing: 2px; margin-top: -5px; font-weight: bold;">
+        LAO SMART MOBILITY
+      </div>
+    </div>
+
+    <h2>🔋 <span style="color: #FF4500; font-weight: bold;">LSM</span> Battery Swaps by Somphone</h2>
+
     <div id="reader"></div>
     <button id="scanBtn" class="btn-scan" onclick="toggleCamera()">📷 OPEN SCANNER</button>
 
@@ -27,8 +38,10 @@
     <input type="text" id="vno" placeholder="Vehicle No">
     <input type="number" id="mil" placeholder="Mileage">
 
-    <button class="btn-in" onclick="process('IN')">LOG IN</button>
-    <button class="btn-out" onclick="process('OUT')">LOG OUT</button>
+    <div class="btn-container">
+      <button id="btnIn" class="btn-in" onclick="process('IN')">LOG IN</button>
+      <button id="btnOut" class="btn-out" onclick="process('OUT')">LOG OUT</button>
+    </div>
 
     <div id="status">Ready</div>
   </div>
